@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211406"/><stop offset=".5" stop-color="#38200b"/><stop offset="1" stop-color="#170d08"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6f2730"/><stop offset=".52" stop-color="#253740"/><stop offset="1" stop-color="#191c25"/></linearGradient>
+ <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4d18d" stop-opacity=".85"/><stop offset="1" stop-color="#b66c34" stop-opacity=".08"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffe6ae" stop-opacity=".9"/><stop offset=".4" stop-color="#e5a65a" stop-opacity=".4"/><stop offset="1" stop-color="#cc783d" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <clipPath id="arch"><path d="M155 905V475C155 245 310 155 540 155S925 245 925 475V905Z"/></clipPath>
+</defs>
+<rect width="1080" height="1350" fill="url(#bg)"/>
+<!-- fine art nouveau border -->
+<rect x="38" y="38" width="1004" height="1274" fill="none" stroke="#b99850" stroke-width="2"/>
+<rect x="54" y="54" width="972" height="1242" fill="none" stroke="#80662e" stroke-width="1"/>
+<path d="M38 170H180Q205 170 220 145 M1042 170H900Q875 170 860 145 M38 1180H180Q205 1180 220 1205 M1042 1180H900Q875 1180 860 1205" fill="none" stroke="#c3a45d" stroke-width="2"/>
+<g fill="none" stroke="#b99850" stroke-width="1.5" opacity=".9"><path d="M76 80Q150 120 76 160Q135 140 180 160Q140 105 180 80Q130 100 76 80Z"/><path d="M1004 80Q930 120 1004 160Q945 140 900 160Q940 105 900 80Q950 100 1004 80Z"/></g>
+<!-- stained glass side panels, original abstract geometry -->
+<g clip-path="url(#arch)">
+ <rect x="130" y="130" width="820" height="820" fill="url(#glass)"/>
+ <path d="M130 130L350 300 285 510 130 620Z" fill="#7b3037" stroke="#a78643" stroke-width="7"/>
+ <path d="M950 130L730 300 795 510 950 620Z" fill="#233b3c" stroke="#a78643" stroke-width="7"/>
+ <path d="M130 620L285 510 330 760 130 905Z" fill="#20313b" stroke="#a78643" stroke-width="7"/>
+ <path d="M950 620L795 510 750 760 950 905Z" fill="#793138" stroke="#a78643" stroke-width="7"/>
+ <path d="M350 300Q540 200 730 300L795 510Q540 420 285 510Z" fill="#482a25" stroke="#a78643" stroke-width="8"/>
+ <path d="M285 510Q540 420 795 510L750 760Q540 680 330 760Z" fill="#2a292d" stroke="#a78643" stroke-width="8"/>
+ <path d="M330 760Q540 680 750 760L820 960H260Z" fill="#34231c" stroke="#a78643" stroke-width="8"/>
+ <!-- slender lead lines -->
+ <g fill="none" stroke="#d0ae5e" stroke-width="3" opacity=".8"><path d="M180 170L320 470M900 170L760 470M160 700L310 560M920 700L770 560M350 300L540 450 730 300M330 760L540 650 750 760"/><path d="M220 280Q280 320 220 380M860 280Q800 320 860 380M198 590Q250 620 205 680M882 590Q830 620 875 680"/></g>
+ <!-- glowing apse and floor -->
+ <path d="M330 915V550Q330 360 540 330Q750 360 750 550V915Z" fill="#211811" stroke="#c0a05a" stroke-width="7"/>
+ <path d="M372 910V562Q372 410 540 382Q708 410 708 562V910Z" fill="#5c3823"/>
+ <ellipse cx="540" cy="515" rx="245" ry="240" fill="url(#light)" filter="url(#blur)"/>
+ <path d="M430 910V578Q430 468 540 447Q650 468 650 578V910Z" fill="#2b211c" stroke="#d0ad65" stroke-width="4"/>
+ <path d="M475 910V592Q475 520 540 498Q605 520 605 592V910Z" fill="url(#warm)"/>
+ <!-- distant light, floor perspective -->
+ <circle cx="540" cy="540" r="23" fill="#fff0cb" opacity=".9"/>
+ <path d="M370 910L490 650H590L710 910Z" fill="#c28b4a" opacity=".18"/>
+ <path d="M245 910H835M305 825H775M350 755H730M405 690H675" stroke="#c19c59" stroke-opacity=".35" stroke-width="2"/>
+ <!-- anonymous lone traveler silhouette -->
+ <ellipse cx="540" cy="750" rx="70" ry="18" fill="#130f0d" opacity=".35"/>
+ <circle cx="540" cy="636" r="25" fill="#211812"/>
+ <path d="M509 672Q540 653 571 672L592 796Q575 818 570 870L590 910H490L510 870Q505 818 488 796Z" fill="#1b1715" stroke="#94713d" stroke-width="2"/>
+ <path d="M508 680L486 770M571 680L594 755" fill="none" stroke="#34231c" stroke-width="13"/>
+ <path d="M540 661V890" stroke="#b78b4b" stroke-opacity=".5" stroke-width="2"/>
+</g>
+<!-- ornamental sunburst medallion -->
+<circle cx="540" cy="525" r="265" fill="none" stroke="#c4a354" stroke-width="3" opacity=".9"/>
+<circle cx="540" cy="525" r="277" fill="none" stroke="#8d7135" stroke-width="1.5"/>
+<g stroke="#c4a354" stroke-width="2" opacity=".72"><path d="M540 235V275M540 775V815M250 525H290M790 525H830"/><path d="M335 320L365 350M715 700L745 730M745 320L715 350M365 700L335 730"/><path d="M440 267L455 300M640 750L655 783M798 425L765 440M315 610L282 625M640 300L655 267M425 750L440 783M765 610L798 625M282 425L315 440"/></g>
+<text x="540" y="105" text-anchor="middle" fill="#c9aa61" font-family="serif" font-size="18" letter-spacing="9">A SONG FOR THE WAY BACK</text>
+<text x="540" y="1155" text-anchor="middle" fill="#f1dfb8" font-family="serif" font-size="43" letter-spacing="1">돌고 돌아, 너에게로</text>
+<path d="M300 1182H780" stroke="#a98a49" stroke-width="1"/>
+<text x="540" y="1234" text-anchor="middle" fill="#e7d3ac" font-family="serif" font-size="26" letter-spacing="2">走遍歲月的迴旋，仍一心奔向你。</text>
+<text x="540" y="1270" text-anchor="middle" fill="#aa8b50" font-family="sans-serif" font-size="12" letter-spacing="5">돌고 돌아, 너에게로</text>
+</svg>

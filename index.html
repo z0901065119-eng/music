@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17110b">
+  <meta name="description" content="돌고 돌아, 너에게로｜走遍歲月的迴旋，仍一心奔向你。聆聽這首寫給歸途的歌。">
+  <title>돌고 돌아, 너에게로 — 走向你</title>
+  <link rel="preload" href="./styles.css" as="style">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="回到首頁"><span class="wordmark-mark">✳</span><span>THE WAY<br>BACK TO YOU</span></a>
+    <nav aria-label="主要導覽">
+      <a href="#listen">聆聽</a>
+      <a href="#story">關於這首歌</a>
+    </nav>
+    <a class="top-link" href="#listen">PLAY THE SONG <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="song-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A SONG FOR THE WAY BACK</p>
+        <p class="kicker">一首關於迴旋與歸來的歌</p>
+        <h1 id="song-title" lang="ko">돌고 돌아,<br><em>너에게로</em></h1>
+        <p class="translation">走過迂迴時光，<br class="mobile-break">終於回到你身邊。</p>
+        <div class="hero-rule"><span></span><span class="rule-star">✦</span><span></span></div>
+        <p class="tagline">走遍歲月的迴旋，<br>仍一心奔向你。</p>
+        <a class="listen-cta" href="#listen"><span class="cta-icon">↓</span> 讓這首歌，陪你走回去</a>
+      </div>
+
+      <div class="hero-art-wrap">
+        <div class="art-halo" aria-hidden="true"></div>
+        <figure class="hero-art">
+          <img src="./專輯宣傳圖-參考風格.svg" alt="深色古金邊框與彩繪玻璃拱窗，暖光照亮一位獨自走向遠方的人">
+          <figcaption><span>돌고 돌아, 너에게로</span><span>01 — THE RETURN</span></figcaption>
+        </figure>
+        <span class="art-note note-top">SOMEWHERE<br>BETWEEN THEN<br>AND NOW</span>
+        <span class="art-note note-bottom">A LIGHT<br>LEFT ON FOR YOU</span>
+      </div>
+      <div class="vertical-caption" aria-hidden="true">A LOVE THAT FINDS ITS WAY</div>
+      <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>01</span></div>
+    </section>
+
+    <section class="player-section" id="listen" aria-labelledby="listen-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> LISTEN CLOSELY</p>
+        <h2 id="listen-title">此刻，<em>就聽見你。</em></h2>
+      </div>
+      <div class="player-card">
+        <div class="track-art" aria-hidden="true"><span>回<br>途</span><i>✳</i></div>
+        <div class="track-meta"><span class="track-label">NOW PLAYING</span><strong lang="ko">돌고 돌아, 너에게로</strong><span>走遍歲月的迴旋，仍一心奔向你。</span></div>
+        <div class="player-controls">
+          <button class="play-button" id="play-button" type="button" aria-label="播放歌曲" aria-pressed="false"><span class="play-glyph" aria-hidden="true">▶</span></button>
+          <div class="timeline-wrap">
+            <div class="timeline-head"><span id="current-time">0:00</span><span id="duration">--:--</span></div>
+            <label class="sr-only" for="seek">歌曲播放進度</label>
+            <input id="seek" class="seek" type="range" min="0" max="1000" value="0" step="1" disabled>
+          </div>
+        </div>
+        <audio id="audio" preload="metadata" src="./돌고%20돌아,%20너에게로.mp3"></audio>
+        <p class="audio-status" id="audio-status" aria-live="polite">按下播放，讓旋律帶你回到那道光裡。</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="story-emblem" aria-hidden="true"><span>✳</span><i></i><b></b></div>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A NOTE TO YOU</p>
+        <h2 id="story-title">走了多遠，<br><em>都還是朝著你。</em></h2>
+        <p>有些相遇，像一條繞遠的路。穿過沉靜的夜、擦身而過的歲月，心裡那盞燈仍為同一個人亮著。</p>
+        <p>《돌고 돌아, 너에게로》——兜兜轉轉之後，仍然走向你。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-mark" href="#home">✳</a>
+    <span>돌고 돌아, 너에게로</span>
+    <span class="footer-note">MADE FOR THE LONG WAY HOME</span>
+    <a class="back-top" href="#home">回到頂端 ↑</a>
+  </footer>
+</body>
+</html>
